@@ -1,0 +1,62 @@
+body{background:#cccc66;color:#18200f;margin:18px auto;padding:0 14px;max-width:960px;font:17px/1.5 Arial,sans-serif}nav,footer,aside{padding:12px 16px;background:#faf8df;text-align:center;border-block:2px solid #676738;margin:12px auto}nav a{display:inline-block;padding:3px 4px}a{color:#153857;text-underline-offset:3px}table{margin:auto;max-width:100%}td{overflow-wrap:anywhere}img{max-width:100%;height:auto}aside,footer,details{font:16px/1.55 Arial;color:#202513}details{text-align:left;background:#fffdf0;padding:12px;margin:12px auto}summary{cursor:pointer;color:#173a50;font-weight:bold}h1,h2{font-family:Verdana;color:#000066}li{margin:4px} @media(max-width:780px){table,tbody,tr,td{display:block;width:auto!important;height:auto!important}body{padding:0 6px}nav{font-size:15px}}
+body,main,main font,nav,aside,button,input,footer,details{font-weight:700!important}h1{font:italic 700 24px Verdana,Arial,sans-serif;margin:15px 0;color:#000066}nav,aside{margin:0 auto}aside{border-top:0}input,button{font:inherit;padding:5px 9px;max-width:95%}button{cursor:pointer}nav [aria-current]{background:#dad98b;color:#000066;text-decoration:none}nav a:hover,nav a:focus{background:#ece9b0}.hint{text-align:center;margin:12px auto;font-size:16px}a:has(img){cursor:zoom-in}img[src*="obit"],img[src*="trial"],img[src*="reunion"],img[src*="disch"],img[src*="enlist"]{filter:grayscale(1) contrast(1.13);width:100%;max-width:890px}img[src*="hake-"]{width:160px;margin:0 6px}img[src*="anthony-holthouse"][width="150"]{width:235px}img[src*="holthouse-j-b"],img[src*="reuland-mary"]{filter:contrast(1.08)}.intro,.kin,.kin div{display:grid;gap:16px;align-items:start}.intro{grid-template-columns:155px 1fr 206px;align-items:center}.kin,.kin div{grid-template-columns:1fr 1fr}.kin h3{grid-column:1/-1;text-align:center;margin:0;color:#000066}.kin{border-block:1px solid #686829;padding:18px 0}.kin img{height:218px;object-fit:contain;width:100%}figure{margin:0;text-align:center}figcaption{font-size:16px;line-height:1.35}.intro img{width:100%}.history{max-width:760px;margin:auto}.links{text-align:center}.intro h2,.history h2{font-size:21px}main img[src$=".gif"]{max-width:100%}main table{table-layout:fixed;width:100%}main table table{table-layout:auto} @media(max-width:740px){.intro,.kin{grid-template-columns:1fr}.intro div{grid-row:1}.intro figure{max-width:220px;margin:auto}.kin img{height:160px}input{width:160px}h1{text-align:center}}
+
+/* Holthouse Family • engraved bookplate */
+.bookplate{
+ position:relative;isolation:isolate;padding:19px 36px 21px;
+ border:3px double #65441b;outline:1px solid #9a7539;outline-offset:-9px;
+ background:radial-gradient(ellipse at center,#fffef1 12%,#faf5da 70%,#eddbac);
+ box-shadow:inset 0 0 13px #8f642432,0 3px 5px #59421633;
+}
+.bookplate:before{content:"";position:absolute;inset:10px;border:1px solid #b79861;pointer-events:none;z-index:-1}
+.leaf{position:absolute;width:74px;height:74px;pointer-events:none;z-index:-1}
+.leaf:nth-child(1){left:2px;top:2px}
+.leaf:nth-child(2){right:2px;top:2px;transform:scaleX(-1)}
+.leaf:nth-child(3){left:2px;bottom:2px;transform:scaleY(-1)}
+.leaf:nth-child(4){right:2px;bottom:2px;transform:scale(-1)}
+.bookplate h1{display:flex;align-items:center;justify-content:center;gap:16px;margin:2px 0 6px;text-align:center;line-height:1.3}
+.bookplate h1:before,.bookplate h1:after{content:"";height:12px;width:min(18%,145px);background:#946829;clip-path:polygon(0 50%,80% 42%,85% 15%,90% 42%,94% 42%,97% 0,100% 50%,97% 100%,94% 58%,90% 58%,85% 85%,80% 58%)}
+.bookplate h1:after{transform:scaleX(-1)}
+.bookplate nav,.bookplate aside{background:none;border:none;padding:5px 12px}
+.bookplate nav{color:#926d36;text-wrap:balance}
+.bookplate nav a{margin:1px 0;text-underline-offset:4px}
+.bookplate nav [aria-current]{border-radius:3px;box-shadow:inset 0 0 0 1px #99814f}
+.bookplate aside{margin:5px auto 0;padding:10px 0 2px;border-top:1px solid #b39961;max-width:88%}
+.bookplate input,.bookplate button{color:#153857;background:#fffef4;border:1px solid #8c6a35;border-radius:3px}
+.bookplate button{background:#ede2bb;padding-inline:14px}
+.bookplate button:hover{background:#dad98b}
+@media(max-width:650px){
+ .bookplate{padding:22px 16px 26px}
+ .bookplate h1{font-size:clamp(19px,5vw,24px);margin:4px auto 8px}
+ .bookplate h1{gap:6px;padding-inline:14px}
+ .bookplate h1:before,.bookplate h1:after{width:10%;min-width:20px;height:9px}
+ .leaf{width:44px;height:44px}
+ .bookplate nav{padding-inline:2px}
+ .bookplate input,.bookplate button{margin-top:6px}
+ .bookplate input{max-width:58%}
+}
+
+body{background-color:#eee2bc;background-image:url('assets/paper.svg'),linear-gradient(90deg,#dfcca0,#f6eccf 22%,#f7efd7 50%,#f6eccf 78%,#dfcca0);color:#2f291d}
+main>table{background:transparent}
+.page-title,.history h2,.reading h2{display:flex;justify-content:center;align-items:center;text-align:center;gap:14px;margin:16px auto;font:700 26px/1.3 Georgia,serif;color:#383421}
+.page-title:before,.page-title:after,.history h2:before,.history h2:after,.reading h2:before,.reading h2:after{content:"";flex:1;max-width:106px;height:11px;background:#885d2c;clip-path:polygon(0 48%,80% 40%,85% 15%,90% 40%,93% 40%,96% 0,100% 50%,96% 100%,93% 60%,90% 60%,85% 85%,80% 60%,0 52%)}
+.page-title:after,.history h2:after,.reading h2:after{transform:scaleX(-1)}
+.bookplate nav [aria-current],.bookplate nav [aria-current]:hover{color:#fff9df;background:#203c42;box-shadow:inset 0 0 0 1px #a9844c;padding-inline:8px}
+main a[href^="viewer"] img,.proof img{box-sizing:border-box;border:1px solid #725029;padding:4px;background:#fff9e8;box-shadow:0 0 0 1px #c7ab78,0 3px 7px #3b230c35;margin-block:6px}
+main a[href^="viewer"]:hover img{outline:2px solid #805b25}
+main img:is([src*="obit"],[src*="trial"],[src*="reunion"],[src*="probate"],[src*="jubilee"]){padding:9px;background:#fffdf4}
+main .transcript{display:block;text-align:left;background:#fffdf4;color:#271f14;border:1px solid #9e7b48;padding:clamp(12px,3vw,27px);max-width:700px;margin:18px auto}
+footer{font-weight:bold;background:#faf4dd}footer p{margin:7px auto;font-size:15px}
+.turn{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.turn a{padding:6px}
+.reading{max-width:780px;margin:auto;line-height:1.6}.reading p{margin:0 0 1em}.reading img{max-width:100%;max-height:640px;display:block;margin:12px auto}
+#jerebaxter:target{background:#ffe189;scroll-margin-top:90px}
+.proof{max-width:920px;margin:auto;text-align:center}.proof img{width:100%;padding:0;margin:0;border:none;display:block}.proof div{position:relative}
+.proof span{position:absolute;transform:translate(-50%,-50%);background:#fff7d3;color:#21170f;font:700 clamp(9px,1.45vw,15px)/1 Arial;padding:.28em;border-radius:50%;min-width:1em;border:1px solid #271b12}
+#numbers:not(:checked)~div span{display:none}
+.proof label{display:inline-block;padding:10px;cursor:pointer}.names{max-width:780px;margin:auto;text-align:left}.names li{break-inside:avoid}
+@media(max-width:600px){.turn{justify-content:center}.page-title{font-size:22px}.proof div{min-width:700px}.proof{overflow-x:auto}.proof span{font-size:12px}}
+
+.page-title,.reading h2,.history h2{gap:clamp(6px,2vw,14px);text-wrap:balance}
+:is(.page-title,.reading h2,.history h2)::before,:is(.page-title,.reading h2,.history h2)::after{min-width:clamp(22px,7vw,44px)}
+@media(max-width:600px){.reading h2,.history h2{font-size:22px}}

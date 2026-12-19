@@ -1,0 +1,11 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Holthouse Family · Enlarged view</title>
+<style>body{margin:0;background:#24251e;font:bold 16px Arial;height:100dvh;display:flex;flex-direction:column}header{background:#faf8df;padding:8px;display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px}button,a{font:inherit;color:#162d42;padding:6px;cursor:pointer}div{overflow:auto;flex:1}img{display:block;margin:auto}input{vertical-align:middle;width:110px}</style>
+<header><button id="less">− Zoom out</button><button id="more">+ Zoom in</button><button id="fit">Fit width</button><button id="full">Actual size</button><label>Contrast <input id="contrast" type="range" min="65" max="195" value="100"></label><label>Brightness <input type="range" id="light" min="60" max="155" value="100"></label><button id="reset">Reset</button><a id="orig">Open image file</a><button id="closeTab">Close tab</button></header>
+<div id="pane"><img id="pic" alt="Holthouse family photograph or document"></div><script>
+const el=id=>document.getElementById(id),p=el("pic"),box=el("pane"),c=el("contrast"),b=el("light"),file=location.hash.slice(1);
+function adjust(){p.style.filter='contrast('+c.value+'%) brightness('+b.value+'%)'}
+function size(w){const k=w/(p.width||1),x=box.scrollLeft+box.clientWidth/2,y=box.scrollTop+box.clientHeight/2;p.style.width=w+'px';box.scrollLeft=x*k-box.clientWidth/2;box.scrollTop=y*k-box.clientHeight/2}
+function reset(){c.value=b.value=100;adjust();p.style.width='100%';box.scrollTo(0,0)}
+el('less').onclick=()=>size(Math.max(120,p.width/1.3));el('more').onclick=()=>size(Math.min(16000,p.width*1.3));el('fit').onclick=()=>p.style.width='100%';el('full').onclick=()=>size(p.naturalWidth);el('reset').onclick=reset;el('closeTab').onclick=()=>window.close();c.oninput=b.oninput=adjust;
+if(/^[a-zA-Z0-9.-]+\.(jpg|png)$/.test(file)){p.onload=()=>{reset();if(/obit|trial|reunion|probate|enlist|disch/.test(file)){c.value=115;adjust()}else p.style.width=Math.min(box.clientWidth,box.clientHeight*p.naturalWidth/p.naturalHeight)+'px'};p.src=el('orig').href='assets/'+file}
+</script></html>
